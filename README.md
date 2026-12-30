@@ -8,6 +8,18 @@
 
 **Offline** · **No packages** · **No account required** · **JSON in and out**
 
+## Which clip deserves a follow-up?
+
+A creator sees 7,600 plays on a pinned Reel and 3,600 on an ordinary post. A pin can change who sees a post, so the sample excludes that clip. In the sample, the ordinary post earned **3.6 times** the typical views of its peers. That makes its opening worth testing again.
+
+- **Plan a sequel** — Compare similar posts from one account. Pick one element to repeat and see whether the result holds on a new clip.
+- **Trim a voiceover** — The sample script takes about 45 to 49 seconds with pauses. For a 30-second slot, shorten the draft before you record.
+
+> [!TIP]
+> Run `node signals.cjs outliers examples/snapshot.json` and compare clips 6 and 7 in [the sample data](examples/snapshot.json).
+
+The numbers identify an unusual result. You still need an experiment to learn why it happened.
+
 ## Try the paper craft example
 
 Download the project, open a terminal in its folder and run the three commands with Node.js 22 or newer. All the sample data is fictional.
