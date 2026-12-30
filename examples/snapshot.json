@@ -1,0 +1,73 @@
+{
+  "schema": "ig-reel-signals-v1",
+  "asOf": "2025-06-30T12:00:00Z",
+  "age": {
+    "minDays": 7,
+    "maxDays": 21
+  },
+  "rows": [
+    {
+      "creator": "paper_sample",
+      "url": "https://www.instagram.com/reel/ExampleFold1/",
+      "publishedAt": "2025-06-12T12:00:00Z",
+      "views": 950,
+      "pinned": false,
+      "paid": false,
+      "ambiguous": false
+    },
+    {
+      "creator": "paper_sample",
+      "url": "https://www.instagram.com/reel/ExampleFold2/",
+      "publishedAt": "2025-06-13T12:00:00Z",
+      "views": 1000,
+      "pinned": false,
+      "paid": false,
+      "ambiguous": false
+    },
+    {
+      "creator": "paper_sample",
+      "url": "https://www.instagram.com/reel/ExampleFold3/",
+      "publishedAt": "2025-06-14T12:00:00Z",
+      "views": 1050,
+      "pinned": false,
+      "paid": false,
+      "ambiguous": false
+    },
+    {
+      "creator": "paper_sample",
+      "url": "https://www.instagram.com/reel/ExampleFold4/",
+      "publishedAt": "2025-06-15T12:00:00Z",
+      "views": 1000,
+      "pinned": false,
+      "paid": false,
+      "ambiguous": false
+    },
+    {
+      "creator": "paper_sample",
+      "url": "https://www.instagram.com/reel/ExampleFold5/",
+      "publishedAt": "2025-06-16T12:00:00Z",
+      "views": 900,
+      "pinned": false,
+      "paid": false,
+      "ambiguous": false
+    },
+    {
+      "creator": "paper_sample",
+      "url": "https://www.instagram.com/reel/ExampleFold6/",
+      "publishedAt": "2025-06-17T12:00:00Z",
+      "views": 3600,
+      "pinned": false,
+      "paid": false,
+      "ambiguous": false
+    },
+    {
+      "creator": "paper_sample",
+      "url": "https://www.instagram.com/reel/ExampleFold7/",
+      "publishedAt": "2025-06-18T12:00:00Z",
+      "views": 7600,
+      "pinned": true,
+      "paid": false,
+      "ambiguous": false
+    }
+  ]
+}

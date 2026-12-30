@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="368" viewBox="0 0 1440 368" role="img" aria-labelledby="title desc">
+<title id="title">Reel Signal Lab</title>
+<desc id="desc">See which clips stand out.</desc>
+<defs>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#FF9ABC" opacity=".26"/></pattern>
+<linearGradient id="bg" x2="1" y2=".7"><stop stop-color="#421C38"/><stop offset="1" stop-color="#121720"/></linearGradient>
+</defs>
+<rect width="1440" height="368" rx="26" fill="url(#bg)"/>
+<rect x="964" y="0" width="476" height="368" fill="url(#grid)"/>
+<g fill="#FF9ABC" font-family="Arial,Helvetica,sans-serif">
+<path d="M73 62h11v24H73zm19-12h11v36H92zm19 5h11v31h-11z"/>
+<text x="140" y="81" font-size="24" letter-spacing="4" font-weight="700">CREATOR TOOLS</text>
+<text x="68" y="208" font-size="91" fill="#fffbee" letter-spacing="-3" font-weight="700">Reel Signal Lab</text>
+<text x="74" y="289" font-size="42" letter-spacing="-.6">See which clips stand out.</text>
+</g>
+<g transform="translate(1207 184) rotate(-9)">
+<rect x="-126" y="-109" width="260" height="252" rx="50" fill="#11151f" stroke="#FF9ABC" stroke-width="4"/>
+<rect x="-118" y="-135" width="260" height="252" rx="50" fill="#FF9ABC"/>
+<g transform="translate(-68 -90)" fill="none" stroke="#421C38" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M17 135h126M30 99v11M64 80v30M98 58v52M132 30v80" stroke-width="14"/><path d="m19 62 53-39m-18-4 23 1-4 23" stroke-width="7"/></g>
+</g></svg>

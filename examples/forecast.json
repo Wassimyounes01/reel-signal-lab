@@ -1,0 +1,41 @@
+{
+  "schema": "ig-topic-forecast-v1",
+  "asOf": "2025-06-30T12:00:00Z",
+  "entries": [
+    {
+      "id": "plan-1",
+      "topic": "bookmarks",
+      "metric": "Weekly saves",
+      "asOf": "2025-06-23T12:00:00Z",
+      "baseline": 10,
+      "direction": "up",
+      "horizonHours": 168,
+      "actual": {
+        "observedAt": "2025-06-30T12:00:00Z",
+        "value": 16
+      }
+    },
+    {
+      "id": "plan-2",
+      "topic": "envelopes",
+      "metric": "Weekly saves",
+      "asOf": "2025-06-23T12:00:00Z",
+      "baseline": 10,
+      "direction": "down",
+      "horizonHours": 168,
+      "actual": {
+        "observedAt": "2025-06-30T12:00:00Z",
+        "value": 11
+      }
+    },
+    {
+      "id": "plan-3",
+      "topic": "notebooks",
+      "metric": "Weekly saves",
+      "asOf": "2025-06-29T12:00:00Z",
+      "baseline": 10,
+      "direction": "up",
+      "horizonHours": 168
+    }
+  ]
+}
