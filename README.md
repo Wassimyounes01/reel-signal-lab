@@ -20,6 +20,18 @@ A creator sees 7,600 plays on a pinned Reel and 3,600 on an ordinary post. A pin
 
 The numbers identify an unusual result. You still need an experiment to learn why it happened.
 
+## See whether a product demo leaves time for a close-up
+
+Asking a chat assistant for a one-minute script can produce a draft that barely fits when read straight through. A demonstration also needs pauses for the viewer to see the result.
+
+**Worked example** — Enter a 150-word spoken script and allow four seconds for a close-up. At 150 to 165 words per minute, the estimated read spans **58.5 to 64 seconds**. The slow end misses the one-minute target. Trim to 135 words with the same pause and the estimate falls to **53.1 to 58 seconds**.
+
+**What you gain** — Compare both timing estimates and record a timed read before filming. You can protect the close-up by cutting words elsewhere.
+
+**When to keep it simple** — Use a stopwatch directly if you already have a recording. Speaker pace can differ from the estimate.
+
+[Compare related tools](../../../genesis-suite/blob/codex/initial-release/TOOLS.md) · [Test against your current workflow](../../../genesis-suite/blob/codex/initial-release/WORKFLOWS.md)
+
 ## Try the paper craft example
 
 Download the project, open a terminal in its folder and run the three commands with Node.js 22 or newer. All the sample data is fictional.
